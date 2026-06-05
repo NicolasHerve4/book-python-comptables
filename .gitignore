@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Fichiers générés à l'exécution des notebooks
+extrait.csv
+rapport_audit.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
